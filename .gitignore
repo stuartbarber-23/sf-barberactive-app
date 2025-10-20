@@ -46,6 +46,7 @@ Thumbs.db
 # Editor and IDE
 .vscode/settings.json
 .vscode/launch.json
+.windsurf/
 
 # Test results
 test-results/
